@@ -1,0 +1,23 @@
+{
+    "folders": [
+        {
+            "name": "project_root",
+            "path": "."
+        },
+        {
+            "name": "node",
+            "path": "./node"
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "node": true
+        },
+        "search.exclude": {
+            "node": true
+        },
+        "files.watcherExclude": {
+            "node": true
+        }
+    }
+}
